@@ -1,0 +1,7 @@
+version: '3.8'
+
+services:
+  inphomania:
+    build: .
+    container_name: inphomania
+    restart: "no"
